@@ -13,14 +13,14 @@ A Flutter mobile application for logging shop visits without an internet connect
 1. Open a terminal in the project folder.
 2. Check the Flutter installation and connected devices.
 
-   ```sh
+   ```bash
    flutter doctor
    flutter devices
    ```
 
 3. Install dependencies and start the app.
 
-   ```sh
+   ```bash
    flutter pub get
    flutter run
    ```
@@ -62,11 +62,22 @@ test/                             Storage, controller, and form tests
 
 ## Validation
 
-```sh
+```bash
 flutter analyze
+```
+
+```bash
 flutter test
 ```
 
 Storage tests use SQLite through `sqflite_common_ffi` on the development machine. They cover persistence and duplicate receipts. Controller tests cover offline saving, reconnection, backoff, overlapping sync requests, and date filtering. The widget test covers form validation and saving.
 
 To format Dart files, run `dart format lib test`.
+
+## Future Improvements
+
+- Integrate a real backend API.
+- Add user authentication.
+- Add background synchronization.
+- Add photo attachments for shop visits.
+- Expand automated testing.
